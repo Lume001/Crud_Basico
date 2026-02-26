@@ -13,7 +13,7 @@ public class Main {
         int qnt = sc.nextInt();
 
         for(int i =0; i<qnt; i++){
-            System.out.println("Dados do "+(i+1)+" usuário: ");
+            System.out.println("Dados do #"+(i+1)+" usuário: ");
             System.out.println("insira um id: ");
             Integer id = sc.nextInt();
             System.out.println("Insira um nome: ");
@@ -32,7 +32,8 @@ public class Main {
                 "1 - cadastrar \n" +
                 "2 - listar\n" +
                 "3 - atualizar \n" +
-                "4 - apagar");
+                "4 - apagar \n" +
+                "5 - sair");
         int n = sc.nextInt();
 
             switch (n) {
@@ -60,6 +61,9 @@ public class Main {
                 case 4:
                     Main.deletar();
                     break;
+                case 5:
+                    System.out.println("até breve!");
+                    return;
                 default:
                     System.out.println("Insira um numero correto!");
             }
