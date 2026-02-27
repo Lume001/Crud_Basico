@@ -1,4 +1,4 @@
-package Exercicios.CrudJavaPuroSimplificado;
+package Exercicios.CrudJavaPuroSimplificado.Model;
 
 public class User {
     private Integer id;
